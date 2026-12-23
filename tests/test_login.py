@@ -1,7 +1,7 @@
 # login test
 def test_login():
-    usuario = "admin"
+    usuario = "administrador"
     password = "1234"
 
-    assert usuario == "admin"
+    assert usuario == "administrador"
     assert password == "1234"
